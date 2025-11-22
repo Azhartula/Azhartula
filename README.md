@@ -26,8 +26,7 @@ For my academic and collaborative work, visit my university GitHub account: [the
 ![DeepLearning](https://img.shields.io/badge/DeepLearning-green)
 
 ## 📫 Contact
-- [LinkedIn](#) *(Add your link here)*
-- azhartula@email.com *(Edit to your real email if you wish)*
+- azhartula@email.com
 
 ---
 
