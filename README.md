@@ -13,17 +13,6 @@ I am currently active in both academic research and applied development, dedicat
 ## 📚 Academic & Collaboration
 For my academic and collaborative work, visit my university GitHub account: [thewitcher](https://github.com/thewitcher)
 
-## 🚀 Featured Projects
-*(You can pin your top repositories to your profile for visitors to instantly access your best work.)*
-
-- [Project Name: GenAI Toolkit](#)
-  *A set of tools for building and experimenting with generative models.*
-
-- [Project Name: Deep Vision](#)
-  *Deep learning framework for image recognition and computer vision applications.*
-
-*…Pin more projects on your profile as you build!*
-
 ## 🏆 Achievements
 - Published [relevant paper title or conference talk]
 - Built production AI systems
@@ -42,4 +31,4 @@ For my academic and collaborative work, visit my university GitHub account: [the
 
 ---
 
-*Feel free to explore my repositories, or reach out for collaboration in Generative AI and Deep Learning!*
+*Feel free to explore my repositories, or reach out for collaboration in Generative AI and Deep Learning!*.
