@@ -11,10 +11,10 @@ I am currently active in both academic research and applied development, dedicat
 - Research & Development: Rapid prototyping, algorithm optimization
 
 ## 📚 Academic & Collaboration
-For my academic and collaborative work, visit my university GitHub account: [thewitcher](https://github.com/thewitcher)
+For my academic and collaborative work, visit my university GitHub account: [thewitcher](https://github.com/thewitcher41)
 
 ## 🏆 Achievements
-- Published [relevant paper title or conference talk]
+- Published CardioFusion Multi model heart diease detection
 - Built production AI systems
 - Collaborated with global teams on open source AI
 
