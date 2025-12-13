@@ -30,7 +30,7 @@ I'm an **AI/ML Engineer** specializing in **Generative AI**, **Deep Learning**, 
 ```yaml
 Location: Islamabad, Pakistan
 Focus: Generative AI | Medical AI | Computer Vision | NLP
-Currently: Building production-grade AI systems &amp; advancing healthcare with ML
+Currently: Building production-grade AI systems & advancing healthcare with ML
 Open to: AI/ML Engineering roles, Research collaborations, Consulting
 ```
 
